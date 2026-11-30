@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="id">
 
-<head prefix="og: https://plateaustate.gov.ng/saber/ fb: https://plateaustate.gov.ng/saber/ product: https://plateaustate.gov.ng/saber/">
+<head prefix="og: https://plateaustate.gov.ng/ fb: https://plateaustate.gov.ng/ product: https://plateaustate.gov.ng/">
   <style id="custom-page-background">
     /* BACKGROUND SELURUH HALAMAN */
     html {
@@ -1740,13 +1740,13 @@
   <link rel="preload" as="font" crossorigin="anonymous" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-demi-webfont.woff2">
   <link rel="preload" as="font" crossorigin="anonymous" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-regular-webfont.woff2">
   <link rel="preload" as="font" crossorigin="anonymous" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-thin-webfont.woff2">
-  <link rel="canonical" href="https://plateaustate.gov.ng/saber/">
+  <link rel="canonical" href="https://plateaustate.gov.ng/">
   <link rel="amphtml" href="https://plateaustate-lt.pages.dev/">
-  <link rel="alternate" hreflang="id-id" href="https://plateaustate.gov.ng/saber/">
-  <link rel="alternate" href="https://plateaustate.gov.ng/saber/">
-  <link rel="alternate" hreflang="id" href="https://plateaustate.gov.ng/saber/">
-  <link rel="alternate" hreflang="en" href="https://plateaustate.gov.ng/saber/">
-  <link rel="alternate" hreflang="x-default" href="https://plateaustate.gov.ng/saber/">
+  <link rel="alternate" hreflang="id-id" href="https://plateaustate.gov.ng/">
+  <link rel="alternate" href="https://plateaustate.gov.ng/">
+  <link rel="alternate" hreflang="id" href="https://plateaustate.gov.ng/">
+  <link rel="alternate" hreflang="en" href="https://plateaustate.gov.ng/">
+  <link rel="alternate" hreflang="x-default" href="https://plateaustate.gov.ng/">
   <link rel="icon" type="image/x-icon" href="https://imgaku1.io/imgs/iconhokilt.jpg">
   <link rel="shortcut icon" type="image/x-icon" href="https://imgaku1.io/imgs/iconhokilt.jpg">
   <style>
@@ -1913,7 +1913,7 @@
 <meta name="google-site-verification" content="zsPG_zm4rtoIG2LpGF7QxAUyCymTxfwQuMBiLBRzx_E" />
 <meta name="google-site-verification" content="cySyBUWUFjuI15savC8_i4MJDwMPZD0JqiXuZEQTeRQ" />
 <meta name="google-site-verification" content="xkOyX6PXiRlLOxFBxkW4dz8hnFvqFxIzt4XlHd0uSOk" />
-  <meta property="og:url" content="https://plateaustate.gov.ng/saber/">
+  <meta property="og:url" content="https://plateaustate.gov.ng/">
   <meta property="product:price:amount" content="10000">
   <meta property="product:price:currency" content="IDR">
   <script type="text/javascript" id="klevu_initsessiondata">
@@ -9347,7 +9347,7 @@
         </div>
       </div>
       <div class="header content"><span data-action="toggle-nav" class="action nav-toggle" tabindex="0"><span>Toggle Nav</span></span>
-        <a class="logo" href="https://plateaustate.gov.ng/saber/" title="" aria-label="store logo">
+        <a class="logo" href="https://plateaustate.gov.ng/" title="" aria-label="store logo">
           <img src="https://imgaku.com/images/gif-lt.gif" title="" alt="" width="200" height="155">
         </a>
         <div class="kanmo-middle-header">
@@ -9355,17 +9355,17 @@
             <div class="top-header-components-mc mobile-component">
               <div class="header_panel_info">
                 <ul>
-                  <li><a href="https://plateaustate.gov.ng/saber/"><span><img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/KanmoCircle.svg"></span>about Kanmo Circle</a></li>
-                  <li><a href="https://plateaustate.gov.ng/saber/"><img loading="lazy" width="22" height="22" alt="gift registry icon" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/gift_blue.svg">gift registry</a></li>
-                  <li><a href="https://plateaustate.gov.ng/saber/"><span><img loading="lazy" width="22" height="22" alt="store finder icon" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/storefinder_blue.svg"></span>store finder</a></li>
-                  <li><a href="https://plateaustate.gov.ng/saber/"><span><img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg"></span>contact us</a></li>
+                  <li><a href="https://plateaustate.gov.ng/"><span><img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/KanmoCircle.svg"></span>about Kanmo Circle</a></li>
+                  <li><a href="https://plateaustate.gov.ng/"><img loading="lazy" width="22" height="22" alt="gift registry icon" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/gift_blue.svg">gift registry</a></li>
+                  <li><a href="https://plateaustate.gov.ng/"><span><img loading="lazy" width="22" height="22" alt="store finder icon" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/storefinder_blue.svg"></span>store finder</a></li>
+                  <li><a href="https://plateaustate.gov.ng/"><span><img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg"></span>contact us</a></li>
                 </ul>
               </div>
             </div>
             <div class="block ves-menu ves-megamenu-mobile " id="menu-top-mothercare1742308061777474800-menu">
               <nav class="navigation" role="navigation" data-action="navigation">
                 <ul id="menu-top-mothercare1742308061777474800" class="ves-megamenu menu-hover ves-horizontal " data-mage-init="{&quot;menu&quot;:{&quot;responsive&quot;:false, &quot;expanded&quot;:false, &quot;position&quot;:{&quot;my&quot;:&quot;left top&quot;,&quot;at&quot;:&quot;left bottom&quot;}}}" data-toggle-mobile-nav="false" data-breeze-processed="true">
-                  <li id="vesitem-884521742308061573800708" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://plateaustate.gov.ng/saber/" style="font-size:12px;" class=" nav-anchor"><span>LANDAKTOTO</span><span class="caret"></span><span class="opener"></span></a>
+                  <li id="vesitem-884521742308061573800708" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://plateaustate.gov.ng/" style="font-size:12px;" class=" nav-anchor"><span>LANDAKTOTO</span><span class="caret"></span><span class="opener"></span></a>
                     <div class="submenu animated  dropdown-menu" style="width:100%;animation-duration: 0.5s;-webkit-animation-duration: 0.5s;">
                       <div class="content-wrap">
                         <div class="megamenu-content" style="width:100%">
@@ -10028,7 +10028,7 @@
                       </div>
                     </div>
                   </li>
-                  <li id="vesitem-8845517423080611320572800" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://plateaustate.gov.ng/saber/" style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>LANDAK TOTO</span><span class="caret"></span><span class="opener"></span></a>
+                  <li id="vesitem-8845517423080611320572800" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://plateaustate.gov.ng/" style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>LANDAK TOTO</span><span class="caret"></span><span class="opener"></span></a>
                     <div class="submenu animated  dropdown-menu" style="width:100%;animation-duration: 0.5s;-webkit-animation-duration: 0.5s;">
                       <div class="content-wrap">
                         <div class="megamenu-content" style="width:100%">
@@ -10188,7 +10188,7 @@
                       </div>
                     </div>
                   </li>
-                  <li id="vesitem-8845817423080611645503736" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://plateaustate.gov.ng/saber/" style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>SITUS TOGEL</span><span class="caret"></span><span class="opener"></span></a>
+                  <li id="vesitem-8845817423080611645503736" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://plateaustate.gov.ng/" style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>SITUS TOGEL</span><span class="caret"></span><span class="opener"></span></a>
                     <div class="submenu animated  dropdown-menu" style="width:100%;animation-duration: 0.5s;-webkit-animation-duration: 0.5s;">
                       <div class="content-wrap">
                         <div class="megamenu-content" style="width:100%">
@@ -10285,7 +10285,7 @@
                       </div>
                     </div>
                   </li>
-                  <li id="vesitem-8846117423080611688273500" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://plateaustate.gov.ng/saber/" style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>TOGEL 4D</span><span class="caret"></span><span class="opener"></span></a>
+                  <li id="vesitem-8846117423080611688273500" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://plateaustate.gov.ng/" style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>TOGEL 4D</span><span class="caret"></span><span class="opener"></span></a>
                     <div class="submenu animated  dropdown-menu" style="animation-duration: 0.5s;-webkit-animation-duration: 0.5s;">
                       <div class="content-wrap">
                         <div class="megamenu-content" style="width:100%">
@@ -10352,7 +10352,7 @@
                       </div>
                     </div>
                   </li>
-                  <li id="vesitem-884641742308061459618024" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://plateaustate.gov.ng/saber/" style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>SLOT GACOR</span><span class="caret"></span><span class="opener"></span></a>
+                  <li id="vesitem-884641742308061459618024" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://plateaustate.gov.ng/" style="font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>SLOT GACOR</span><span class="caret"></span><span class="opener"></span></a>
                     <div class="submenu animated  dropdown-menu" style="width:100%;animation-duration: 0.5s;-webkit-animation-duration: 0.5s;">
                       <div class="content-wrap">
                         <div class="megamenu-content" style="width:100%">
@@ -10465,7 +10465,7 @@
                       </div>
                     </div>
                   </li>
-                  <li id="vesitem-8846717423080612122176647" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://plateaustate.gov.ng/saber/" style="max-lines: 2;
+                  <li id="vesitem-8846717423080612122176647" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://plateaustate.gov.ng/" style="max-lines: 2;
 line-height: 20px;
 width:100%;
 font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>LANDAKTOTO TOGEL</span><span class="caret"></span><span class="opener"></span></a>
@@ -10564,7 +10564,7 @@ font-size:12px;white-space: nowrap;" class=" nav-anchor"><span>LANDAKTOTO TOGEL<
                       </div>
                     </div>
                   </li>
-                  <li id="vesitem-88470174230806170878408" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://plateaustate.gov.ng/saber/" style="white-space: nowrap;
+                  <li id="vesitem-88470174230806170878408" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://plateaustate.gov.ng/" style="white-space: nowrap;
 font-size:12px;
 " class=" nav-anchor"><span>LANDAKTOTO SLOT</span><span class="caret"></span><span class="opener"></span></a>
                     <div class="submenu animated  dropdown-menu" style="width:100%;animation-duration: 0.5s;-webkit-animation-duration: 0.5s;">
@@ -10617,7 +10617,7 @@ font-size:12px;
                       </div>
                     </div>
                   </li>
-                  <li id="vesitem-8847317423080612096131144" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://plateaustate.gov.ng/saber/" target="_self" data-hover-color="#fff !important" data-hover-bgcolor="#000 !important" data-color="#fff !important" data-bgcolor="#000 !important" style="color: #fff !important;background-color: #000 !important;" class=" nav-anchor"><span>LANDAKTOTO LOGIN</span></a></li>
+                  <li id="vesitem-8847317423080612096131144" class=" nav-item level0 submenu-left subhover  dropdown level-top "><a href="https://plateaustate.gov.ng/" target="_self" data-hover-color="#fff !important" data-hover-bgcolor="#000 !important" data-color="#fff !important" data-bgcolor="#000 !important" style="color: #fff !important;background-color: #000 !important;" class=" nav-anchor"><span>LANDAKTOTO LOGIN</span></a></li>
                 </ul>
               </nav>
             </div>
@@ -10890,7 +10890,7 @@ font-size:12px;
           });
         </script>
         <div class="actions dropdown options switcher-options no-chevron account-dropdown" data-trigger="true" data-dropdown-parent="true">
-          <a class="action toggle switcher-trigger" href="https://plateaustate.gov.ng/saber/" title="Akun Saya" data-mage-init="{&quot;dropdown&quot;:{&quot;dialog&quot;:null}}" data-toggle="dropdown" data-trigger-keypress-button="true" data-breeze-processed="true" data-dropdown="true" aria-haspopup="true">
+          <a class="action toggle switcher-trigger" href="https://plateaustate.gov.ng/" title="Akun Saya" data-mage-init="{&quot;dropdown&quot;:{&quot;dialog&quot;:null}}" data-toggle="dropdown" data-trigger-keypress-button="true" data-breeze-processed="true" data-dropdown="true" aria-haspopup="true">
             <div id="customer-name-container" data-bind="scope: 'customer-name'">
               <div id="customer-name" class="customer-name" data-bind="visible: isLoggedIn(), text: getFirstName()" style="display: none;"></div>
             </div><span class="abs-visually-hidden">Akun Saya</span>
@@ -10909,10 +10909,10 @@ font-size:12px;
                 });
               </script>
               <li style="display: none;">
-                <a href="https://plateaustate.gov.ng/saber/"> buat akun </a>
+                <a href="https://plateaustate.gov.ng/"> buat akun </a>
               </li>
               <li>
-                <a href="https://plateaustate.gov.ng/saber/">
+                <a href="https://plateaustate.gov.ng/">
                   <span>Bantuan</span>
                 </a>
               </li>
@@ -10920,12 +10920,12 @@ font-size:12px;
           </div>
         </div>
         <div class="actions dropdown options switcher-options no-chevron no-chevron wishlist-dropdown dropdown-lg">
-          <a class="action toggle switcher-trigger" href="https://plateaustate.gov.ng/saber/" title="Daftar Keinginan">
+          <a class="action toggle switcher-trigger" href="https://plateaustate.gov.ng/" title="Daftar Keinginan">
             <span class="abs-visually-hidden">Daftar Keinginan</span>
           </a>
         </div>
         <div data-block="minicart" class="minicart-wrapper">
-          <a class="action showcart" href="https://plateaustate.gov.ng/saber/" data-bind="scope: 'minicart_content'">
+          <a class="action showcart" href="https://plateaustate.gov.ng/" data-bind="scope: 'minicart_content'">
             <span class="text empty" data-bind="
             css: {
                 empty: !!getCartParam('summary_count') == false
@@ -11535,7 +11535,7 @@ font-size:12px;
                             "@context": "https://schema.org",
                             "@type": "Organization",
                             "name": "LANDAKTOTO TOGEL",
-                            "url": "https://plateaustate.gov.ng/saber/",
+                            "url": "https://plateaustate.gov.ng/",
                             "logo": "https://imgaku.com/images/gif-lt.gif",
                             "description": "LANDAKTOTO mengangkat era baru informasi slot online gacor dan link situs togel online terbaik dengan pembahasan teknologi permainan, fitur Maxwin, dan result Toto Macau.",
                             "foundingDate": "2024",
@@ -11557,17 +11557,17 @@ font-size:12px;
                               "@type": "ListItem",
                               "position": 1,
                               "name": "LANDAKTOTO",
-                              "item": "https://plateaustate.gov.ng/saber/"
+                              "item": "https://plateaustate.gov.ng/"
                             }, {
                               "@type": "ListItem",
                               "position": 2,
                               "name": "SITUS TOGEL",
-                              "item": "https://plateaustate.gov.ng/saber/"
+                              "item": "https://plateaustate.gov.ng/"
                             }, {
                               "@type": "ListItem",
                               "position": 3,
                               "name": "SLOT GACOR",
-                              "item": "https://plateaustate.gov.ng/saber/"
+                              "item": "https://plateaustate.gov.ng/"
                             }]
                           }
                         </script>
@@ -11599,8 +11599,8 @@ font-size:12px;
                 </div>
                 <div class="product attribute overview">
                   <h1>LANDAKTOTO Back! Era Baru Akses Slot Online Gacor & Link Situs Togel Online Terbaik 2026</h1>
-                  <p>Mengusung konsep era baru tahun 2026 <a href="https://plateaustate.gov.ng/saber/">LANDAKTOTO</a> mengangkat perkembangan informasi slot online gacor dan link situs togel online terbaik melalui pembahasan yang lebih modern, lengkap, dan terstruktur. Perkembangan teknologi permainan, inovasi provider internasional, serta informasi pasaran Toto Macau menjadi bagian dari identitas branding LANDAKTOTO.</p>
-                  <p>Selain mengangkat perkembangan slot online, <strong><a href="https://plateaustate.gov.ng/saber/">LANDAKTOTO</a>membahas informasi togel online dengan fokus pada Toto Macau 4D, data keluaran angka, paito, serta berbagai pasaran internasional. Informasi pasaran seperti Macau, Hongkong, Singapore, dan Sydney memiliki karakteristik serta jadwal keluaran masing-masing. Penyajian data yang terstruktur membantu pembaca memahami perbedaan setiap pasaran dan mekanisme hasil undian.</strong></p><strong>
+                  <p>Mengusung konsep era baru tahun 2026 <a href="https://plateaustate.gov.ng/">LANDAKTOTO</a> mengangkat perkembangan informasi slot online gacor dan link situs togel online terbaik melalui pembahasan yang lebih modern, lengkap, dan terstruktur. Perkembangan teknologi permainan, inovasi provider internasional, serta informasi pasaran Toto Macau menjadi bagian dari identitas branding LANDAKTOTO.</p>
+                  <p>Selain mengangkat perkembangan slot online, <strong><a href="https://plateaustate.gov.ng/">LANDAKTOTO</a>membahas informasi togel online dengan fokus pada Toto Macau 4D, data keluaran angka, paito, serta berbagai pasaran internasional. Informasi pasaran seperti Macau, Hongkong, Singapore, dan Sydney memiliki karakteristik serta jadwal keluaran masing-masing. Penyajian data yang terstruktur membantu pembaca memahami perbedaan setiap pasaran dan mekanisme hasil undian.</strong></p><strong>
                     <p>Ketepatan informasi result harian menjadi aspek penting dalam pembahasan togel online. Setiap data keluaran perlu dicocokkan dengan sumber yang dapat diverifikasi, sedangkan data historis tidak dapat menjamin hasil undian berikutnya.</p>
                   </strong>
                 </div><strong>
@@ -11608,7 +11608,7 @@ font-size:12px;
               </div><strong>
                 <div class="product-config">
                   <div class="product-add-form">
-                    <form data-product-sku="52135545-AYO01" action="https://plateaustate.gov.ng/saber/" method="post" id="product_addtocart_form" novalidate="true" data-catalog-addtocart-initialized="1">
+                    <form data-product-sku="52135545-AYO01" action="https://plateaustate.gov.ng/" method="post" id="product_addtocart_form" novalidate="true" data-catalog-addtocart-initialized="1">
                       <input type="hidden" name="product" value="600193">   
                       <input type="hidden" name="selected_configurable_option" value="">
                       <input type="hidden" name="related_product" id="related-products-field" value="">
@@ -11803,76 +11803,76 @@ function myFunction() {
                     <div class="main-image-wrapper">
                       <img alt="" class="main-image" src="https://imgmahasuhu.io/images/2026/08/16/platform-terpercaya-3.jpeg" width="608" height="608">
                     </div>
-                    <a href="https://plateaustate.gov.ng/saber/" class="prev" tabindex="-1">
+                    <a href="https://plateaustate.gov.ng/" class="prev" tabindex="-1">
                       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
                       </svg>
                     </a>
-                    <a href="https://plateaustate.gov.ng/saber/" class="next" tabindex="-1">
+                    <a href="https://plateaustate.gov.ng/" class="next" tabindex="-1">
                       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
                       </svg>
                     </a>
                     <div class="controls">
-                      <a href="https://plateaustate.gov.ng/saber/" class="zoom zoom-in">
+                      <a href="https://plateaustate.gov.ng/" class="zoom zoom-in">
                         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                           <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"></path>
                         </svg>
                       </a>
-                      <a href="https://plateaustate.gov.ng/saber/" class="zoom zoom-out">
+                      <a href="https://plateaustate.gov.ng/" class="zoom zoom-out">
                         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                           <path stroke-linecap="round" stroke-linejoin="round" d="M20 12H4"></path>
                         </svg>
                       </a>
                     </div>
-                    <a href="https://plateaustate.gov.ng/saber/" class="close">
+                    <a href="https://plateaustate.gov.ng/" class="close">
                       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
                       </svg>
                     </a>
                   </div>
                   <div class="thumbnails ">
-                    <a class="item active" href="https://plateaustate.gov.ng/saber/" title="View Image">
+                    <a class="item active" href="https://plateaustate.gov.ng/" title="View Image">
                       <span class="slide-image-container">
                         <img loading="lazy" alt="" src="https://imgmahasuhu.io/images/2026/08/16/platform-terpercaya-3.jpeg">
                       </span>
                     </a>
-                    <a class="item" href="https://plateaustate.gov.ng/saber/" title="View Image">
+                    <a class="item" href="https://plateaustate.gov.ng/" title="View Image">
                       <span class="slide-image-container">
                         <img loading="lazy" alt="" src="https://imgmahasuhu.io/images/2026/08/16/platform-terpercaya-3.jpeg">
                       </span>
                     </a>
-                    <a class="item" href="https://plateaustate.gov.ng/saber/" title="View Image">
+                    <a class="item" href="https://plateaustate.gov.ng/" title="View Image">
                       <span class="slide-image-container">
                         <img loading="lazy" alt="" src="https://imgmahasuhu.io/images/2026/08/16/platform-terpercaya-3.jpeg">
                       </span>
                     </a>
-                    <a class="item" href="https://plateaustate.gov.ng/saber/" title="View Image">
+                    <a class="item" href="https://plateaustate.gov.ng/" title="View Image">
                       <span class="slide-image-container">
                         <img loading="lazy" alt="" src="https://imgmahasuhu.io/images/2026/08/16/platform-terpercaya-3.jpeg">
                       </span>
                     </a>
-                    <a class="item" href="https://plateaustate.gov.ng/saber/" title="View Image">
+                    <a class="item" href="https://plateaustate.gov.ng/" title="View Image">
                       <span class="slide-image-container">
                         <img loading="lazy" alt="" src="https://imgmahasuhu.io/images/2026/08/16/platform-terpercaya-3.jpeg">
                       </span>
                     </a>
-                    <a class="item" href="https://plateaustate.gov.ng/saber/" title="View Image">
+                    <a class="item" href="https://plateaustate.gov.ng/" title="View Image">
                       <span class="slide-image-container">
                         <img loading="lazy" alt="" src="https://imgmahasuhu.io/images/2026/08/16/platform-terpercaya-3.jpeg">
                       </span>
                     </a>
-                    <a class="item" href="https://plateaustate.gov.ng/saber/" title="View Image">
+                    <a class="item" href="https://plateaustate.gov.ng/" title="View Image">
                       <span class="slide-image-container">
                         <img loading="lazy" alt="" src="https://imgmahasuhu.io/images/2026/08/16/platform-terpercaya-3.jpeg">
                       </span>
                     </a>
-                    <a class="item" href="https://plateaustate.gov.ng/saber/" title="View Image">
+                    <a class="item" href="https://plateaustate.gov.ng/" title="View Image">
                       <span class="slide-image-container">
                         <img loading="lazy" alt="" src="https://imgmahasuhu.io/images/2026/08/16/platform-terpercaya-3.jpeg">
                       </span>
                     </a>
-                    <a class="item" href="https://plateaustate.gov.ng/saber/" title="View Image">
+                    <a class="item" href="https://plateaustate.gov.ng/" title="View Image">
                       <span class="slide-image-container">
                         <img loading="lazy" alt="" src="https://imgmahasuhu.io/images/2026/08/16/platform-terpercaya-3.jpeg">
                       </span>
@@ -12987,8 +12987,8 @@ function myFunction() {
                 {
                   "@context": "https://schema.org",
                   "@type": "Product",
-                  "@id": "https://plateaustate.gov.ng/saber/#LANDAKTOTO",
-                  "url": "https://plateaustate.gov.ng/saber/",
+                  "@id": "https://plateaustate.gov.ng/#LANDAKTOTO",
+                  "url": "https://plateaustate.gov.ng/",
                   "name": "LANDAKTOTO : Platform Slot Gacor Terlengkap & Situs Togel 4D Tepercaya 2026",
                   "description": "LANDAKTOTO mengangkat era baru informasi slot online gacor dan link situs togel online terbaik dengan pembahasan teknologi permainan, fitur Maxwin, dan result Toto Macau.",
                   "category": "Slot Gacor dan permainan taruhan rendah",
@@ -14964,37 +14964,37 @@ function myFunction() {
                 <div class="pagebuilder-column shop-with-us-column-mc" data-content-type="column" data-appearance="full-height" data-background-images="{}" data-element="main" data-pb-style="CEU4VQX">
                   <h4 class="heading-shop-with-us-kanmo-mc" data-content-type="heading" data-appearance="default" data-element="main">LANDAKTOTO</h4>
                   <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
-                    <p><a href="https://plateaustate.gov.ng/saber/">LANDAK TOTO</a></p>
+                    <p><a href="https://plateaustate.gov.ng/">LANDAK TOTO</a></p>
                   </div>
                   <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
-                    <p><a href="https://plateaustate.gov.ng/saber/">SITUS TOGEL</a></p>
+                    <p><a href="https://plateaustate.gov.ng/">SITUS TOGEL</a></p>
                   </div>
                   <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
-                    <p><a href="https://plateaustate.gov.ng/saber/">TOGEL 4D</a></p>
+                    <p><a href="https://plateaustate.gov.ng/">TOGEL 4D</a></p>
                   </div>
                   <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
-                    <p><a href="https://plateaustate.gov.ng/saber/">SLOT GACOR</a></p>
+                    <p><a href="https://plateaustate.gov.ng/">SLOT GACOR</a></p>
                   </div>
                   <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
-                    <p><a href="https://plateaustate.gov.ng/saber/">LANDAKTOTO TOGEL</a></p>
+                    <p><a href="https://plateaustate.gov.ng/">LANDAKTOTO TOGEL</a></p>
                   </div>
                   <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
-                    <p><a href="https://plateaustate.gov.ng/saber/">LANDAKTOTO SLOT</a></p>
+                    <p><a href="https://plateaustate.gov.ng/">LANDAKTOTO SLOT</a></p>
                   </div>
                   <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
-                    <p><a href="https://plateaustate.gov.ng/saber/">LANDAKTOTO LOGIN</a></p>
+                    <p><a href="https://plateaustate.gov.ng/">LANDAKTOTO LOGIN</a></p>
                   </div>
                   <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
-                    <p><a href="https://plateaustate.gov.ng/saber/">LANDAKTOTO DAFTAR</a></p>
+                    <p><a href="https://plateaustate.gov.ng/">LANDAKTOTO DAFTAR</a></p>
                   </div>
                 </div>
                 <div class="pagebuilder-column need-help-column-mc" data-content-type="column" data-appearance="full-height" data-background-images="{}" data-element="main" data-pb-style="PO3J8MC">
                   <h4 class="heading-need-help-kanmo-mc" data-content-type="heading" data-appearance="default" data-element="main">butuh bantuan? hubungi kami</h4>
                   <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
-                    <p><a href="https://plateaustate.gov.ng/saber/">https://plateaustate-lt.pages.dev/</a></p>
+                    <p><a href="https://plateaustate.gov.ng/">https://plateaustate-lt.pages.dev/</a></p>
                   </div>
                   <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
-                    <p><a href="https://plateaustate.gov.ng/saber/">bantuan dan faq</a></p>
+                    <p><a href="https://plateaustate.gov.ng/">bantuan dan faq</a></p>
                   </div>
                   <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
                     <p><a href="tel:+6221123456777">022 138 303 777</a></p>
@@ -15004,9 +15004,9 @@ function myFunction() {
                     <div class="footer-desktop">
                       <p>https://plateaustate-lt.pages.dev/</p>
                       <div style="display:flex;column-gap:20px">
-                        <a class="item" href="https://plateaustate.gov.ng/saber/"><img width="10" height="19" alt="facebook icon" src="https://www.mothercare.co.id/media/wysiwyg/mothercare/Vector_1_.png"></a>
-                        <a class="item" href="https://plateaustate.gov.ng/saber/"><img width="24" height="25" alt="instagram icon" src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_instagram-alt.png"></a>
-                        <a class="item" href="https://plateaustate.gov.ng/saber/"> <img width="24" height="25" alt="youtube icon" src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_youtube.png"></a>
+                        <a class="item" href="https://plateaustate.gov.ng/"><img width="10" height="19" alt="facebook icon" src="https://www.mothercare.co.id/media/wysiwyg/mothercare/Vector_1_.png"></a>
+                        <a class="item" href="https://plateaustate.gov.ng/"><img width="24" height="25" alt="instagram icon" src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_instagram-alt.png"></a>
+                        <a class="item" href="https://plateaustate.gov.ng/"> <img width="24" height="25" alt="youtube icon" src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_youtube.png"></a>
                       </div>
                     </div>
                     <style>
@@ -15047,9 +15047,9 @@ function myFunction() {
                     <div class="footer-mobile" style="text-align:center;margin-top:15px;">
                       <p>ikuti kami di media sosial</p>
                       <div style="display:flex;column-gap:20px;justify-content: center;">
-                        <a class="item" href="https://plateaustate.gov.ng/saber/"><img src="https://www.mothercare.co.id/media/wysiwyg/mothercare/Vector_1_.png" alt="facebook icon"></a>
-                        <a class="item" href="https://plateaustate.gov.ng/saber/"><img src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_instagram-alt.png" alt="instagram icon"></a>
-                        <a class="item" href="https://plateaustate.gov.ng/saber/"> <img src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_youtube.png" alt="youtube icon"></a>
+                        <a class="item" href="https://plateaustate.gov.ng/"><img src="https://www.mothercare.co.id/media/wysiwyg/mothercare/Vector_1_.png" alt="facebook icon"></a>
+                        <a class="item" href="https://plateaustate.gov.ng/"><img src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_instagram-alt.png" alt="instagram icon"></a>
+                        <a class="item" href="https://plateaustate.gov.ng/"> <img src="https://www.mothercare.co.id/media/wysiwyg/mothercare/upgrade_245_bxl_youtube.png" alt="youtube icon"></a>
                       </div>
                     </div>
                   </div>
@@ -15059,7 +15059,7 @@ function myFunction() {
                   <div data-content-type="html" data-appearance="default" data-element="main" data-decoded="true">
                     <div class="footer-promo">
                       <span><img loading="lazy" width="359" height="90" src="https://www.mothercare.co.id/media/wysiwyg/footer_payment_method.png" alt="mothercare payment method"></span>
-                      <span><a href="https://plateaustate.gov.ng/saber/"><img loading="lazy" width="117" height="60" style="max-height: 60px;margin:0 auto 15px;" src="https://imgaku.com/images/gif-lt.gif" alt="iso logo"></a></span>
+                      <span><a href="https://plateaustate.gov.ng/"><img loading="lazy" width="117" height="60" style="max-height: 60px;margin:0 auto 15px;" src="https://imgaku.com/images/gif-lt.gif" alt="iso logo"></a></span>
                     </div>
                     <div>
                       <span>Direktorat Jenderal Perlindungan Konsumen dan Tertib Niaga <br> Kementerian Perdagangan RI <br> WhatsApp: 0 22 138 303 777 </span>
@@ -15124,7 +15124,7 @@ function myFunction() {
         require(['jquery', 'Magento_Ui/js/modal/modal'], function($, modal) {
           let dataMinicart = $('#giftreg-message-minicart');
           let datapdp = $('#giftreg-message-pdp');
-          let formUrl = 'https://plateaustate.gov.ng/saber/';
+          let formUrl = 'https://plateaustate.gov.ng/';
           // $('.action.showcart').click(function(){
           //  setTimeout(function(){
           //    $('#minicart-content-wrapper .block-content').find('#giftreg-message-minicart').remove();
@@ -15490,7 +15490,7 @@ function myFunction() {
                         "component": "Magento_MultipleWishlist/js/view/multiple-wishlist",
                         "config": {
                             "multipleWishlistOptions": {
-                                "createUrl": "https://plateaustate.gov.ng/saber/",
+                                "createUrl": "https://plateaustate.gov.ng/",
                                 "wishlistLink": ".action.towishlist"
                             }
                         }
